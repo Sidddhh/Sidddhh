@@ -152,12 +152,6 @@ I'm an Information Technology graduate and technology enthusiast passionate abou
 
 ---
 
-## 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Sidddhh&theme=tokyo-night&hide_border=true)](https://github.com/Sidddhh)
-
----
-
 ## ✍️ Developer Quote
 
 <div align="center">
